@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "WyriHaximus/github-action-next-semvers",
+    "synced_tag": "v1.2.1",
+    "synced_commit": "18aa9ed4152808ab99b88d71f5481e41f8d89930",
+    "archived": false
+  }
+}
